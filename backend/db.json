@@ -1,0 +1,111 @@
+{
+  "students": [
+    {
+      "id": 1761286754437,
+      "name": "GURUCHARAN A",
+      "resume_path": "C:\\Users\\Admin\\Desktop\\placement-tracker-mvp\\backend\\uploads\\1761286752193-813078758-cv_Gurucharan.pdf",
+      "resume_score": 100,
+      "resume_meta": {
+        "score": 100,
+        "score_breakdown": {
+          "objective": 10,
+          "education": 15,
+          "internship": 15,
+          "projects": 20,
+          "skills": 20,
+          "certifications": 10,
+          "activities": 5,
+          "languages": 5,
+          "keyword_bonus": 20
+        },
+        "keywords_found": [
+          "embedded",
+          "vlsi",
+          "arduino",
+          "c",
+          "c++",
+          "python",
+          "matlab",
+          "vivado",
+          "pcb",
+          "microcontroller",
+          "digital",
+          "electronics",
+          "keil",
+          "project",
+          "internship"
+        ],
+        "sections_found": [
+          "objective",
+          "education",
+          "internship",
+          "projects",
+          "skills",
+          "certifications",
+          "activities",
+          "languages"
+        ],
+        "suggestions": [
+          "Excellent resume — well structured and comprehensive."
+        ],
+        "word_count": 404,
+        "ai_feedback": "Error from Gemini: \n  No API_KEY or ADC found. Please either:\n    - Set the `GOOGLE_API_KEY` environment variable.\n    - Manually pass the key with `genai.configure(api_key=my_api_key)`.\n    - Or set up Application Default Credentials, see https://ai.google.dev/gemini-api/docs/oauth for more information."
+      },
+      "created_at": "2025-10-24T06:19:14.437Z"
+    }
+  ],
+  "users": [
+    {
+      "id": 1761137527301,
+      "name": "Gurucharan A",
+      "usn": "4KV22EC019",
+      "email": "adoorgurucharan@gmail.com",
+      "mobile": "9778077365",
+      "password": "$2b$10$oZSnKtUHlVegW/QoTCb6j.Nj4.qi8e7AbEatG6A8O1bQBc/yXBZxW",
+      "created_at": "2025-10-22T12:52:07.301Z"
+    },
+    {
+      "id": 1761278205936,
+      "name": "Keerthan K S",
+      "usn": "4KV22EC026",
+      "email": "keerthanks@gmail.com",
+      "mobile": "9876543210",
+      "password": "$2b$10$szY81ummCFjdmdD4Y6l6fO7knqzLjOuG1Xi1.Vd.TDDn3j8Tg.I3q",
+      "created_at": "2025-10-24T03:56:45.936Z"
+    }
+  ],
+  "offices": [
+    {
+      "id": 1,
+      "name": "Admin",
+      "email": "admin@123.com",
+      "password": "$2b$10$1xKVrDXftE1tJZTJPy0KIeCef8KFqA.uqTE/rB6It5833hb51ABt.",
+      "created_at": "2025-10-23T18:30:00.000Z"
+    }
+  ],
+  "profileRecords": [
+    {
+      "id": 1761287019437,
+      "email": "adoorgurucharan@gmail.com",
+      "type": "certification",
+      "title": "ABC",
+      "description": "QWERTY",
+      "organization": "XYZ",
+      "date": "2022-10-10",
+      "certificate_path": "1761287019388-300489101-Gurucharan_Jul_2025_participation_68351.pdf",
+      "created_at": "2025-10-24T06:23:39.437Z"
+    }
+  ],
+  "interviewInsights": [
+    {
+      "id": 1761277539470,
+      "email": "adoorgurucharan@gmail.com",
+      "date": "2020-01-01",
+      "interviewer": "ABC",
+      "rating": 6,
+      "communication": 7,
+      "comments": "NIL",
+      "created_at": "2025-10-24T03:45:39.470Z"
+    }
+  ]
+}
